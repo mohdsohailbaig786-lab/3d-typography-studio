@@ -2,6 +2,10 @@
 
 A small web tool: type a word, get 3D text. Works with Urdu and English.
 
+## Live page
+
+https://mohdsohailbaig786-lab.github.io/3d-typography-studio/
+
 ## How to open it
 
 1. Download `index.html` from this repository (or clone it).
